@@ -1,0 +1,19 @@
+{
+  "name": "fampay-gateway",
+  "version": "1.0.0",
+  "description": "Official Node.js & TypeScript SDK for SR King FamPay Gateway — free automated UPI payment links and HMAC-SHA256 webhook verification.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "keywords": ["fampay", "upi", "payment-gateway", "india", "telegram-bot", "webhook"],
+  "author": "SR King (SRKing5306)",
+  "license": "MIT",
+  "homepage": "https://fampaygateway.lovable.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SRKing5306/fampay-gateway-js.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
