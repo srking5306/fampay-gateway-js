@@ -1,6 +1,6 @@
 import crypto from "node:crypto";
 
-export const DEFAULT_BASE_URL = "https://fampaygateway.lovable.app";
+export const DEFAULT_BASE_URL = "https://pay.srkings.in";
 
 export class FamPayGateway {
   constructor(code, options = {}) {
