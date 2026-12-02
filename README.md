@@ -1,6 +1,6 @@
 # fampay-gateway (Node.js / TypeScript SDK)
 
-Official zero-dependency Node.js & TypeScript SDK for **[SR King FamPay Gateway](https://fampaygateway.lovable.app)**.
+Official zero-dependency Node.js & TypeScript SDK for **[SR King FamPay Gateway](https://pay.srkings.in)**.
 
 ```js
 import { FamPayGateway, verifyWebhookSignature } from "fampay-gateway";
@@ -10,6 +10,6 @@ const payUrl = gw.createLink(199, "ORD1001", "https://yoursite.com/thanks");
 const paid = await gw.isPaid("ORD1001", 199);
 ```
 
-- Dashboard: [https://fampaygateway.lovable.app/dashboard](https://fampaygateway.lovable.app/dashboard)
-- Free UPI QR Tool: [https://fampaygateway.lovable.app/tools](https://fampaygateway.lovable.app/tools)
-- Integration Docs: [https://fampaygateway.lovable.app/integration](https://fampaygateway.lovable.app/integration)
+- Dashboard: [https://pay.srkings.in/dashboard](https://pay.srkings.in/dashboard)
+- Free UPI QR Tool: [https://pay.srkings.in/tools](https://pay.srkings.in/tools)
+- Integration Docs: [https://pay.srkings.in/integration](https://pay.srkings.in/integration)
